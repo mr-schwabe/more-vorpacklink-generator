@@ -201,7 +201,7 @@ document.addEventListener("DOMContentLoaded", async function () {
     createElements()
 
     var search_input = document.getElementById("search")
-        search_input.addEventListener("keyup", async function () {
+        search_input.addEventListener("keyup", function () {
         updateElements(search_input.value)
     })
 
