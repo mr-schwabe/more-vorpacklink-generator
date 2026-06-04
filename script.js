@@ -244,7 +244,7 @@ document.addEventListener("DOMContentLoaded", async function () {
         url_products = products_params.split(",")
     }
 
-    const response = await fetch("/products.json")
+    const response = await fetch("/more-vorpacklink-generator/products.json")
     data = await response.json()
     for (product of data.products){
         for (variant of product.variants){
