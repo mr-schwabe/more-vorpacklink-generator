@@ -244,7 +244,7 @@ document.addEventListener("DOMContentLoaded", async function () {
         url_products = products_params.split(",")
     }
 
-    const response = await fetch("https://morenutrition.de/products.json")
+    const response = await fetch("https://morenutrition.de/products.json?limit=9999")
     data = await response.json()
     for (product of data.products){
         for (variant of product.variants){
