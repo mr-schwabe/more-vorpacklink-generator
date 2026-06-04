@@ -1,29 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>More Vorpacklink Generator</title>
-    <script src="script.js"></script>
     <link rel="stylesheet" href="style.css">
-</head>
+    <script src="https://kit.fontawesome.com/713cadab38.js" crossorigin="anonymous"></script>
+    <script src="mark.min.js"></script>
+    <script src="script.js"></script>
 <body>
     <div id="page-title">
-        <img src="https://morenutrition.de/cdn/shop/files/226x112_More_Logo.png?v=1756107233&width=90" alt=""> 
+        <img src="https://morenutrition.de/cdn/shop/files/226x112_More_Logo.png?v=1756107233&width=200" alt="" width="90"> 
          Vorpacklink Generator
     </div>
-    
     <div id="selected-products">
         <input type="text" name="search" id="search" placeholder="Suche">
         <button id="copy-link">Vorpacklink kopieren</button>
-        <button><a href="https://morenutrition.de/cart/" target="_blank" id="direct-checkout">Direkt zum Checkout</a></button>
+        <button><a href="https://morenutrition.de" target="_blank" id="direct-checkout"><i class="fa-solid fa-up-right-from-square"></i> Zum Checkout</a></button>
         <p class="line-breaker"></p>
+        Rabattcode eingeben: <input type="text" name="discount" id="discount" placeholder="Rabattcode eingeben" value="">
         Dein individueller Vorpacklink:
-        <input type="text" name="result-url" id="result-url" readonly value="https://morenutrition.de/cart/">
-        <h2>Deine Auswahl:</h2>
+        <input type="text" name="result-url" id="result-url" readonly value="https://morenutrition.de">
+        <h2 id="selection-info">Deine Auswahl: 0.00 €</h2>
     </div>
     <div id="product-loader">
-        Lade More Produkte...
+        Lade More Produkte
+        <i class="fa-solid fa-spinner fa-spin-pulse"></i>
     </div>
 </body>
 </html>
